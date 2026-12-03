@@ -33,7 +33,7 @@ BlynkTimer timer;
 
 // Function to read sensor data and send to Blynk
 void sendSensorData() {
-  float humidity = dht.readHumidity();
+  float humidity = dht.readHumidity(DHTPIN22);
   float temperature = dht.readTemperature(); // Use dht.readTemperature(true) for Fahrenheit
 
   // Check if any reads failed and exit early to try again
